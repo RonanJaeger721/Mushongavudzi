@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mushongavudzi Beauty Studio | HD Lace Wigs</title>
+    <meta
+      name="description"
+      content="Mushongavudzi Beauty Studio HD lace wigs, frontals, luxury bundles, texture codes, order terms, and WhatsApp contacts."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="Mushongavudzi home">
+        <img src="assets/logo-header.png" alt="Mushongavudzi Beauty Studio logo">
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#shop">Shop</a>
+        <a href="#bundles">Bundles</a>
+        <a href="#pricing">Prices</a>
+        <a href="#textures">Textures</a>
+        <a href="#contact">Cart</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">HD Lace Wigs and Beauty Studio</p>
+          <h1 id="hero-title">Mushongavudzi</h1>
+          <p class="hero-copy">
+            A premium shopping hub for HD lace wigs, luxury bundles, natural textures, and polished installs.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#shop">
+              <span aria-hidden="true">+</span>
+              Shop collection
+            </a>
+            <a class="button secondary" href="#pricing">
+              View prices
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro band reveal">
+        <div>
+          <p class="section-kicker">Readily available</p>
+          <h2>HD lace, frontals, and luxury bundles in one boutique cart.</h2>
+        </div>
+        <div class="intro-notes" aria-label="Order notes">
+          <p><strong>Lead time:</strong> orders take at least 21 days.</p>
+          <p><strong>Deposit:</strong> 50% secures your order.</p>
+          <p><strong>Raw hair:</strong> add $30-$50 depending on the option.</p>
+        </div>
+      </section>
+
+      <section class="shop-hub reveal" id="shop" aria-labelledby="shop-title">
+        <div class="shop-heading">
+          <div>
+            <p class="section-kicker">Online shop</p>
+            <h2 id="shop-title">Shop the collection.</h2>
+            <p>
+              Choose your lace, length, texture, bundles, and raw hair upgrade. Your cart prepares a clean WhatsApp order with the 50% deposit shown.
+            </p>
+          </div>
+          <div class="shop-stats" aria-label="Shopping highlights">
+            <span><strong>21</strong> day order window</span>
+            <span><strong>50%</strong> deposit</span>
+            <span><strong>100g</strong> bundles</span>
+          </div>
+        </div>
+
+        <div class="shop-filters" role="list" aria-label="Product filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="wig">Wigs</button>
+          <button class="filter-button" type="button" data-filter="frontal">Frontals</button>
+          <button class="filter-button" type="button" data-filter="bundle">Bundles</button>
+        </div>
+
+        <div class="shop-shell">
+          <div class="shop-grid" id="shopGrid" aria-live="polite"></div>
+
+          <aside class="cart-panel" aria-labelledby="cart-title">
+            <div class="cart-head">
+              <div>
+                <p class="section-kicker">Bag</p>
+                <h3 id="cart-title">Your order</h3>
+              </div>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+              <p class="empty-cart">Your cart is waiting for the perfect lace.</p>
+            </div>
+            <div class="cart-summary">
+              <div><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div>
+              <div><span>50% deposit</span><strong id="cartDeposit">$0</strong></div>
+            </div>
+            <a class="button primary wide disabled" id="cartCheckout" href="https://wa.me/263776680897" target="_blank" rel="noreferrer" aria-disabled="true">
+              Checkout on WhatsApp
+            </a>
+            <button class="text-button" id="clearCart" type="button">Clear cart</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="order-builder reveal" aria-labelledby="builder-title">
+        <div class="builder-copy">
+          <p class="section-kicker">Quick estimate</p>
+          <h2 id="builder-title">Need one wig only?</h2>
+          <p>
+            Build a single HD lace estimate and send it directly to the studio.
+          </p>
+        </div>
+        <form class="builder-panel" id="orderForm">
+          <div class="field-grid">
+            <label>
+              Lace option
+              <select id="optionSelect" name="lace"></select>
+            </label>
+            <label>
+              Length
+              <select id="lengthSelect" name="length"></select>
+            </label>
+            <label>
+              Texture
+              <select id="textureSelect" name="texture">
+                <option value="S - Straight">S - Straight</option>
+                <option value="BW - BodyWave">BW - BodyWave</option>
+                <option value="KS - Kinky Straight">KS - Kinky Straight</option>
+                <option value="WW - WaterWave">WW - WaterWave</option>
+                <option value="JC - Jerry Curl">JC - Jerry Curl</option>
+              </select>
+            </label>
+            <label>
+              Raw hair add-on
+              <select id="rawSelect" name="raw">
+                <option value="0">No raw hair add-on</option>
+                <option value="30">Add $30</option>
+                <option value="40">Add $40</option>
+                <option value="50">Add $50</option>
+              </select>
+            </label>
+          </div>
+          <div class="quote-box" aria-live="polite">
+            <span>Estimated total</span>
+            <strong id="quoteTotal">$45</strong>
+          </div>
+          <a class="button primary wide" id="quoteLink" href="https://wa.me/263776680897" target="_blank" rel="noreferrer">
+            Send estimate on WhatsApp
+          </a>
+        </form>
+      </section>
+
+      <section class="visual-pair reveal">
+        <figure>
+          <img src="assets/lace-sizes.jpeg" alt="Different HD lace closure and frontal sizes labelled from 2x6 to 13x6.">
+        </figure>
+        <div>
+          <p class="section-kicker">Lace sizes</p>
+          <h2>From slim closures to full frontals.</h2>
+          <p>
+            Choose smaller closures for easy everyday wear, or larger HD lace frontals when you want more parting space and styling flexibility.
+          </p>
+        </div>
+      </section>
+
+      <section class="pricing reveal" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-heading">
+          <p class="section-kicker">Catalogue</p>
+          <h2 id="pricing-title">HD lace price list</h2>
+          <p>Prices are listed in USD and grouped by lace type.</p>
+        </div>
+
+        <div class="price-section">
+          <h3>Glueless options</h3>
+          <div class="price-grid" id="gluelessGrid"></div>
+        </div>
+
+        <div class="price-section">
+          <h3>Frontal options</h3>
+          <div class="price-grid" id="frontalGrid"></div>
+        </div>
+      </section>
+
+      <section class="bundles reveal" id="bundles" aria-labelledby="bundles-title">
+        <div class="bundle-layout">
+          <div>
+            <p class="section-kicker">Luxury bundles</p>
+            <h2 id="bundles-title">The gorgeous hair experience.</h2>
+            <p>
+              Bundle prices are quoted for one single 100g bundle. For a full head, choose two or more bundles depending on the fullness required and your closure size.
+            </p>
+            <div class="bundle-notes" aria-label="Luxury bundle order notes">
+              <p><strong>Lead time:</strong> orders take at least 21 days.</p>
+              <p><strong>Deposit:</strong> 50% secures your order.</p>
+              <p><strong>Textures:</strong> prices apply to all hair textures.</p>
+            </div>
+            <a class="button primary" href="https://wa.me/263776680897?text=Hi%20Mushongavudzi%2C%20I%20would%20like%20to%20order%20luxury%20bundles." target="_blank" rel="noreferrer">
+              <span aria-hidden="true">+</span>
+              Order luxury bundles
+            </a>
+          </div>
+          <figure class="bundle-flyer">
+            <img src="assets/luxury-bundles.jpeg" alt="Mushongavudzi luxury bundles flyer showing straight, wavy, and curly bundles with prices.">
+          </figure>
+        </div>
+        <div class="bundle-grid" id="bundleGrid"></div>
+      </section>
+
+      <section class="textures reveal" id="textures" aria-labelledby="textures-title">
+        <div>
+          <p class="section-kicker">Texture codes</p>
+          <h2 id="textures-title">Pick the finish that fits your style.</h2>
+        </div>
+        <ul class="texture-list" aria-label="Hair texture codes">
+          <li><strong>S</strong><span>Straight</span></li>
+          <li><strong>BW</strong><span>BodyWave</span></li>
+          <li><strong>KS</strong><span>Kinky Straight</span></li>
+          <li><strong>WW</strong><span>WaterWave</span></li>
+          <li><strong>JC</strong><span>Jerry Curl</span></li>
+        </ul>
+      </section>
+
+      <section class="gallery reveal" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="section-kicker">Studio looks</p>
+          <h2 id="gallery-title">Clean finishes, confident styling.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-large">
+            <img src="assets/team.jpeg" alt="Mushongavudzi Beauty Studio team portrait.">
+          </figure>
+          <figure>
+            <img src="assets/bodywave-close.jpeg" alt="Body wave HD lace hairstyle close-up.">
+          </figure>
+          <figure>
+            <img src="assets/straight-close.jpeg" alt="Straight HD lace hairstyle close-up.">
+          </figure>
+          <figure>
+            <img src="assets/kinky-wave.jpeg" alt="Kinky textured HD lace hairstyle.">
+          </figure>
+          <figure>
+            <img src="assets/bodywave-full.jpeg" alt="Full body wave HD lace hairstyle.">
+          </figure>
+          <figure>
+            <img src="assets/straight-full.jpeg" alt="Full straight HD lace hairstyle.">
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact" aria-labelledby="contact-title">
+        <img src="assets/logo-white.jpeg" alt="Mushongavudzi Beauty Studio logo" class="contact-logo">
+        <div>
+          <p class="section-kicker">Thank you for supporting the brand</p>
+          <h2 id="contact-title">Ready to secure your order?</h2>
+          <p>
+            Send your cart, lace size, length, texture code, and raw hair preference. A 50% deposit secures the order.
+          </p>
+          <div class="contact-actions">
+            <a class="button primary" href="https://wa.me/263776680897?text=Hi%20Elvamariah%2C%20I%20would%20like%20to%20order%20from%20Mushongavudzi." target="_blank" rel="noreferrer">Elvamariah: +263 776 680 897</a>
+            <a class="button secondary dark" href="https://wa.me/263772573729?text=Hi%20Nyasha%20Sylvia%2C%20I%20would%20like%20to%20order%20from%20Mushongavudzi." target="_blank" rel="noreferrer">Nyasha Sylvia: +263 772 573 729</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Mushongavudzi Beauty Studio</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
